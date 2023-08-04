@@ -1,3 +1,13 @@
+# 此项目将不再更新！ No More Updates Or Bugfix! 
+
+此项目已改名为 YiJingFramework.EntityRelations ，[点击这里了解更多信息。](./Update-To-EntityRelations)
+
+The project has been renamed to YiJingFramework.PrimitiveTypes, and [click here for more details.](./Update-To-EntityRelations)
+
+# =================
+
+
+
 Welcome to the `YiJingFramework.EntityRelationships.MostAccepted` wiki!
 
 ---
